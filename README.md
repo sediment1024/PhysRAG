@@ -198,8 +198,8 @@ stages of training. When reproducing our experiments, we recommend saving
 checkpoints at regular intervals, selecting the best checkpoint on the
 validation set, and evaluating that checkpoint on the test set.
 
-**PhysGenBench evaluation correction.** We used the open-source evaluation
-protocol for PhysGenBench. The paper mistakenly describes it as closed-source.
+**PhyGenBench evaluation correction.** We used the open-source evaluation
+protocol for PhyGenBench. The paper mistakenly describes it as closed-source.
 We apologize for the error and any confusion it caused.
 
 ## Evaluation
