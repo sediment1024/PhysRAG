@@ -184,6 +184,24 @@ The released configuration uses two GPUs, BF16, DeepSpeed ZeRO-3 with CPU
 offload, gradient checkpointing, learning rate `1e-6`, 20 epochs, and checkpoint
 saving every 400 optimizer steps. See [`docs/TRAINING.md`](docs/TRAINING.md).
 
+## Checkpoint and Evaluation Notes
+
+**Checkpoint availability.** The currently released checkpoint has known
+issues and performs worse than the checkpoint we lost when the server that
+stored it became unavailable. We are preparing an updated checkpoint and
+plan to replace the current release once it is ready. Thank you for your
+patience.
+
+**Checkpoint selection.** The epoch count in the training script specifies
+the training budget. The best validation performance may occur at different
+stages of training. When reproducing our experiments, we recommend saving
+checkpoints at regular intervals, selecting the best checkpoint on the
+validation set, and evaluating that checkpoint on the test set.
+
+**PhysGenBench evaluation correction.** We used the open-source evaluation
+protocol for PhysGenBench. The paper mistakenly describes it as closed-source.
+We apologize for the error and any confusion it caused.
+
 ## Evaluation
 
 Wrappers are provided for:
