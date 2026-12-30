@@ -186,11 +186,7 @@ saving every 400 optimizer steps. See [`docs/TRAINING.md`](docs/TRAINING.md).
 
 ## Checkpoint and Evaluation Notes
 
-**Checkpoint availability.** The currently released checkpoint has known
-issues and performs worse than the checkpoint we lost when the server that
-stored it became unavailable. We are preparing an updated checkpoint and
-plan to replace the current release once it is ready. Thank you for your
-patience.
+**Checkpoint update.** The previously released checkpoint had known issues and underperformed relative to our original checkpoint (which was lost when the storage server became unavailable). We have now replaced `merged_model.pt` with an updated checkpoint and updated `SHA256SUMS` accordingly. Users who downloaded the earlier release are advised to re-download the latest checkpoint.
 
 **Checkpoint selection.** The epoch count in the training script specifies
 the training budget. The best validation performance may occur at different
